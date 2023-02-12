@@ -12,5 +12,5 @@ Con esta propuesta, se busca generar un valor agregado a las tiendas revendedora
 
 ## Contenido
 * [Entregable](https://github.com/scorreah/bseller/wiki/Entregable)
-* [Guia de Estilo de Programacion](Estilo)
-* [Reglas de Programacion](Reglas-Programacion)
+* [Guia de Estilo de Programacion](https://github.com/scorreah/bseller/wiki/Guia-de-Estilo-de-Programacion)
+* [Reglas de Programacion](https://github.com/scorreah/bseller/wiki/Reglas-de-Programaci%C3%B3n)
