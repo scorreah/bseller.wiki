@@ -1,4 +1,3 @@
-# BSeller
 ## Descripcion
 BSeller, será una tienda online de reventa de sneakers exclusivos. La cual tendrá como elemento diferenciador un sistema de pujas, con el cual se busca vender al mejor postor sus unidades únicas de sneakers. 
 
@@ -10,3 +9,8 @@ Con esta propuesta, se busca generar un valor agregado a las tiendas revendedora
 * David Gomez Correa
 * Samuel Meneses Diaz
 * Simón Correa Henao
+
+## Contenido
+* [Entregable](https://github.com/scorreah/bseller/wiki/Entregable)
+* [Guia de Estilo de Programacion](Estilo)
+* [Reglas de Programacion](Reglas-Programacion)
