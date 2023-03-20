@@ -1,1 +1,1 @@
-Aqupi irá la guía de estilo de programación
+Para mantener un estilo único de programación se usará la herramienta [Laravel Pint](https://laravel.com/docs/10.x/pint). Y se correrá con el comando `./vendor/bin/pint` e la carpeta del proyecto, antes de cada commit.
