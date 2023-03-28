@@ -2,6 +2,7 @@
 ![image](https://user-images.githubusercontent.com/68755819/227957827-05b64f45-9110-44a9-8995-d30140e51416.png)
 
 # Diagrama de arquitectura
+![Arquitectura](https://user-images.githubusercontent.com/68755819/228112419-5c7d9c75-176e-498d-a082-e5b0ebd5efde.png)
 
 # Funcionalidades adicionales
 ## Filtro de zapatos por marca
