@@ -10,4 +10,7 @@ Tenemos en este caso una paleta de colores de 4 colores, siendo la misma del hom
 Tenemos una paleta de 3 colores, blanco para las letras del navbar, gris oscuro para los headers y un gris nardo para los párrafos. El tipo de letra viene siendo el mismo en todas las opciones anteriores y posteriores a revisar en este documento, para concluir orders y bids, vemos que tiene un botón de fácil acceso en el navbar en el cual se distingue con su nombre de “Orders” y “Bids”.
 
 ### 4.	 Cart: 
-En la última parte de Cart, se sigue usando la misma paleta de colores de Shoes, los cuales siguen siendo distintivos en el boton de “total to pay”. Vemos que se implementa una lista, en las cuales se muestran de manera organizada los zapatos que tengas en el carrito. 
+En la parte de Cart, se sigue usando la misma paleta de colores de Shoes, los cuales siguen siendo distintivos en el boton de “total to pay”. Vemos que se implementa una lista, en las cuales se muestran de manera organizada los zapatos que tengas en el carrito. 
+
+### 5.   Profile:
+Por último, en el apartado de profile se hace uso de la misma paleta de colores de toda la página web, vemos también la incorporación de un forms, el cual es el encargado de ingresar el balance a tu cuenta Y por último se ve un botón azul; El cual es el encargado de añadir fondos a tu cuenta de bseller, gracias a la incorporación de la API de paypal. 
