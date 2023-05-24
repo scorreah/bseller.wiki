@@ -1,6 +1,8 @@
 # Diagrama de clases 
+![DiagramaClases2](https://github.com/scorreah/bseller/assets/68928329/3bfa73a3-e73f-44a7-bdbd-c67cb1ec7ea1)
 
 # Diagrama de arquitectura
+![DiagramaArquitectura2](https://github.com/scorreah/bseller/assets/68928329/470db2d2-2207-4ce1-930e-5d9b52ba7782)
 
 # Informe visual de bseller
 ### Este es un informe en el cual el arquitecto reviso y tomo nota de que todo bseller este bien visualmente para el cliente. 
