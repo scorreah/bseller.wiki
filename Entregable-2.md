@@ -1,3 +1,7 @@
+# Diagrama de clases 
+
+# Diagrama de arquitectura
+
 # Informe visual de bseller
 ### Este es un informe en el cual el arquitecto reviso y tomo nota de que todo bseller este bien visualmente para el cliente. 
 ### 1.	 Home:  
